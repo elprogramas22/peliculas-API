@@ -1,0 +1,84 @@
+body {
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    background: radial-gradient(ellipse at center, #232526 0%, #0f2027 100%);
+    color: #ffd700;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(90deg, #111 0%, #333 100%);
+    padding: 30px 0 20px 0;
+    border-bottom: 4px solid #ffd700;
+    box-shadow: 0 4px 20px #000a;
+}
+
+h1 {
+    margin: 0;
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    font-size: 3em;
+    letter-spacing: 4px;
+    color: #ffd700;
+    text-shadow: 2px 2px 8px #000, 0 0 10px #ffd70088;
+}
+
+input[type="text"] {
+    margin: 12px 0;
+    padding: 12px;
+    width: 270px;
+    border: 2px solid #ffd700;
+    border-radius: 8px;
+    background: #222;
+    color: #ffd700;
+    font-size: 1.1em;
+    outline: none;
+    transition: border 0.2s;
+}
+
+input[type="text"]:focus {
+    border: 2px solid #fff;
+    background: #333;
+}
+
+button#buscador {
+    padding: 12px 40px;
+    background: linear-gradient(90deg, #ffd700 0%, #bfa100 100%);
+    color: #222;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    box-shadow: 0 2px 10px #000a;
+    letter-spacing: 2px;
+    transition: background 0.2s, color 0.2s;
+}
+
+button#buscador:hover {
+    background: #fffbe0;
+    color: #bfa100;
+}
+
+#contenedor-imagen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.pelicula-card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    max-width: 220px;
+    text-align: center;
+    background: rgb(29, 28, 28);
+    border-radius: 8px;
+}
+
+.pelicula-card img {
+    max-width: 200px;
+    height: auto;
+    border-radius: 4px;
+}
