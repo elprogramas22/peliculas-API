@@ -1,4 +1,4 @@
-const apiURL = "https://68c8a0a25d8d9f514735d55e.mockapi.io/usuario/movies"
+const apiURL = "https://68d46fe2214be68f8c694248.mockapi.io/movies"
 
 document.getElementById("buscador").addEventListener("click", () =>{
     const pelicula ={
@@ -35,8 +35,14 @@ function mostrarImagen(pelicula) {
     contenedor.appendChild(card);
 }
 
+window.addEventListener("DOMContentLoaded", getData);
+
 function getData(){
     fetch(apiURL)
     .then(respuesta => respuesta.json())
-    .then (data => console.log(data))
+    .then (data => {
+        const contenedor = document.getElementById("contenedor-imagen");
+        contenedor.innerHTML = "";
+        data.forEach(pelicula => mostrarImagen(pelicula));
+    });
 }
